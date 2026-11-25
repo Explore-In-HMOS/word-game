@@ -2,7 +2,7 @@
 
 # Word Game Wearable
 
-A word puzzle game built for *HarmonyOS Next* smartwatches. Draw lines through letter circles to spell words hidden in a crossword grid.
+A word puzzle game built for *HarmonyOS* smartwatches. Draw lines through letter circles to spell words hidden in a crossword grid.
 
 ---
 
